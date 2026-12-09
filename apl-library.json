@@ -1,20 +1,20 @@
 {
-  "name": "taskcluster_urls",
-  "package": "taskcluster-urls",
-  "version": "1.0.0",
-  "title": "مكتبة taskcluster_urls — مكتبة taskcluster_urls للغة APL للغة APL",
-  "description": "مكتبة taskcluster_urls للغة APL. كلمات عربية للغة APL تلف حزمة taskcluster_urls.",
-  "entry": "taskcluster_urls_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "taskcluster-urls"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "taskcluster_urls"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-taskcluster_urls"
+ "name": "taskcluster_urls",
+ "package": "taskcluster-urls",
+ "version": "1.0.0",
+ "title": "مكتبة taskcluster_urls للغة APL",
+ "description": "مكتبة taskcluster_urls للغة APL. كلمات عربية للغة APL تلف حزمة taskcluster_urls.",
+ "entry": "taskcluster_urls_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "taskcluster-urls"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "taskcluster_urls"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-taskcluster_urls"
 }
